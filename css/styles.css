@@ -1,0 +1,31 @@
+/* Скидання базових маркерів та падінгів для списку */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  justify-content: center;
+}
+
+/* Розрахунок ширини елементів для трьох колонок на великих екранах */
+.gallery-item {
+  width: calc((100% - 48px) / 3);
+  box-sizing: border-box;
+}
+
+/* Робимо зображення гнучкими та однаковими за висотою */
+.gallery-image {
+  width: 100%;
+  height: 240px;
+  object-fit: cover; /* Зображення заповнює блок без деформації пропорцій */
+  transition: transform 0.3s ease;
+  display: block;
+}
+
+/* Ефект легкого збільшення при наведенні курсору */
+.gallery-image:hover {
+  transform: scale(1.03);
+  cursor: zoom-in;
+}
